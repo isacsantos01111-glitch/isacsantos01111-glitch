@@ -1,8 +1,8 @@
-# Isac de Jesus Santos
+# Isac Santos (Isac de Jesus Santos)
 
 **Front-End em formação na Eurofarma • Itapevi/SP • em busca da primeira vaga de Jovem Aprendiz em TI**
 
-Sou Isac de Jesus Santos, estudante de Desenvolvimento Front-End e do 1º ano do Ensino Médio. Construo projetos web reais com **HTML5, CSS3 e JavaScript puro**, sem frameworks, com foco em acessibilidade, responsividade e funcionamento offline. Meu objetivo é crescer em Front-End e seguir para Python, automações e Cibersegurança.
+Sou Isac Santos (Isac de Jesus Santos), conhecido no GitHub como **isacsantos01111** / **isacsantos01111-glitch**, estudante de Desenvolvimento Front-End e do 1º ano do Ensino Médio. Construo projetos web reais com **HTML5, CSS3 e JavaScript puro**, sem frameworks, com foco em acessibilidade, responsividade e funcionamento offline. Meu objetivo é crescer em Front-End e seguir para Python, automações e Cibersegurança.
 
 - **Portfólio completo:** https://isacsantos01111-glitch.github.io/portifolio-principal/
 - **Currículo em PDF:** https://isacsantos01111-glitch.github.io/portifolio-principal/curriculo.html
